@@ -6,30 +6,36 @@
 ---
 
 ## 🚀 About Me
-I build responsive and clean web interfaces using HTML and CSS.  
-Currently learning JavaScript to improve my frontend skills.
+I’m a frontend developer focused on building responsive and user-friendly websites using HTML and CSS.  
+Currently learning JavaScript to add interactivity and dynamic features.
 
 ---
 
-## 🛠️ Skills
-- HTML  
-- CSS  
+## 🛠️ Tech Stack
+- HTML5  
+- CSS3  
 - Responsive Design  
+- (Learning JavaScript)
 
 ---
 
-## 📂 Projects
-- Responsive Landing Page  
-- Portfolio Website  
-- Calculator UI  
-- Bento Grid Layout  
+## 📂 Featured Projects
+- 🔹 Responsive Landing Page  
+- 🔹 Portfolio Website  
+- 🔹 Calculator UI  
+- 🔹 Bento Grid Layout  
 
 ---
 
 ## 🌐 Live Projects
-(Coming soon...)
+(Deploying soon on Vercel 🚀)
 
 ---
 
-## 📫 Contact
+## 📈 GitHub Stats
+![Prosper's GitHub stats](https://github-readme-stats.vercel.app/api?username=Prosper105&show_icons=true)
+
+---
+
+## 📫 Connect With Me
 - GitHub: https://github.com/Prosper105
