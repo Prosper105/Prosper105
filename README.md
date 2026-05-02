@@ -1,16 +1,35 @@
-## Hi there 👋
+# 👋 Hi, I'm Promise Prosper
 
-<!--
-**Prosper105/Prosper105** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Frontend Developer  
+📍 Nigeria  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+I build responsive and clean web interfaces using HTML and CSS.  
+Currently learning JavaScript to improve my frontend skills.
+
+---
+
+## 🛠️ Skills
+- HTML  
+- CSS  
+- Responsive Design  
+
+---
+
+## 📂 Projects
+- Responsive Landing Page  
+- Portfolio Website  
+- Calculator UI  
+- Bento Grid Layout  
+
+---
+
+## 🌐 Live Projects
+(Coming soon...)
+
+---
+
+## 📫 Contact
+- GitHub: https://github.com/Prosper105
